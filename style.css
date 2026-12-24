@@ -81,3 +81,9 @@ code{font-size:14px;word-break:break-all}
  .hero img{width:158px;border-radius:26px}
  .hero .button{font-size:14px;padding-inline:14px}
 }
+.google p,.google dd{color:var(--dim);line-height:1.7}
+.google dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,390px),1fr));gap:12px;margin:20px 0}
+.google dl div{padding:20px 22px;background:var(--soft);border-radius:16px}
+.google dt{font-size:17px;font-weight:700}
+.google dd{margin:6px 0 0}
+.google a{color:var(--blue);text-decoration:underline;text-underline-offset:4px}
