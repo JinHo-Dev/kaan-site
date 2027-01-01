@@ -105,3 +105,29 @@ code{font-size:14px;word-break:break-all}
 .google a{color:var(--blue);text-decoration:underline;text-underline-offset:4px}
 :lang(th):is(body,h1,.section,.item strong,article h2,.langs a){letter-spacing:normal}
 h1:lang(th){line-height:1.4}
+
+/* iPad preview and the four-pane guide */
+.ipad-feature{
+ display:grid;grid-template-columns:minmax(0,4fr) minmax(0,6fr);align-items:center;
+ gap:6%;margin-top:32px;padding:5% 6%;border-radius:28px;overflow:hidden;
+ background:radial-gradient(ellipse at 90% 100%,#608ff331,transparent 68%),var(--soft)
+}
+.ipad-feature h2{font-size:clamp(26px,3vw,38px);line-height:1.23;letter-spacing:-.04em;margin:14px 0;text-wrap:balance}
+.ipad-feature h2:lang(th){letter-spacing:normal;line-height:1.45}
+.ipad-feature p,.ipad-example figcaption{color:var(--dim);text-wrap:pretty}
+.version-link,.ipad-link{color:var(--blue);font-weight:650}
+.version-link{font-size:14px}
+.ipad-link{display:inline-block;margin-top:20px}
+.ipad-link span{white-space:nowrap}
+.ipad-link:hover,.version-link:hover{text-decoration:underline;text-underline-offset:4px}
+.ipad-screen{
+ display:block;width:100%;height:auto;border:clamp(5px,.8vw,10px) solid #101824;
+ border-radius:clamp(14px,2vw,25px);box-shadow:0 16px 34px #0f2b5526
+}
+.ipad-example{margin:24px auto 40px;max-width:680px}
+.ipad-example figcaption{font-size:15px;margin:18px 0 0}
+@media(max-width:760px){
+ .ipad-feature{grid-template-columns:1fr;gap:24px;padding:28px 6%;margin-top:20px;border-radius:22px}
+ .ipad-feature h2{margin:8px 0 12px}
+ .ipad-link{margin-top:12px}
+}
